@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Result Calculation</title>
+    </head>
+    <body>
+        <h2>Student Result</h2>
+        <script>
+            let sub1 = Number(prompt("Enter marks for Subject 1:"));
+            let sub2 = Number(prompt("Enter marks for Subject 2:"));
+            let sub3 = Number(prompt("Enter marks for Subject 3:"));
+            let sub4 = Number(prompt("Enter marks for Subject 4:"));
+            let sub5 = Number(prompt("Enter marks for Subject 5:"));
+            let total = sub1 + sub2 + sub3 + sub4 + sub5;
+            let average = total / 5;
+            let result;
+            if (average >= 40 && sub1 >= 35 && sub2 >= 35 && sub3 >= 35 && sub4 >= 35 && sub5 >= 35) {
+                result = "Pass";
+            } else {
+                result = "Fail";
+            }
+            document.write("Total Marks: " + total + "<br>");
+            document.write("Average : " + average.toFixed(2) + "<br>");
+            document.write("Result: " + result);
+        </script>
+    </body>
+</html>
